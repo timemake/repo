@@ -1,0 +1,118 @@
+{
+  "id": "sea",
+  "name": "바다",
+  "emoji": "🌊",
+  "count": 10,
+  "cards": [
+    {
+      "id": "sea-01",
+      "title": "Island Skull",
+      "photographer": "intographics",
+      "pixabayId": "1599527",
+      "sourceUrl": "https://pixabay.com/photos/mystery-island-dinosaur-skull-1599527/",
+      "image": "cards/sea/sea-01_1599527.jpg",
+      "thumb": "cards/sea/thumbs/sea-01_1599527.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "sea-02",
+      "title": "Sea Ocean",
+      "photographer": "StockSnap",
+      "pixabayId": "2563389",
+      "sourceUrl": "https://pixabay.com/photos/sea-ocean-water-nature-night-sky-2563389/",
+      "image": "cards/sea/sea-02_2563389.jpg",
+      "thumb": "cards/sea/thumbs/sea-02_2563389.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "sea-03",
+      "title": "Beach Ocean",
+      "photographer": "jiangfei20200519",
+      "pixabayId": "5234306",
+      "sourceUrl": "https://pixabay.com/photos/beach-sea-ocean-shore-waves-5234306/",
+      "image": "cards/sea/sea-03_5234306.jpg",
+      "thumb": "cards/sea/thumbs/sea-03_5234306.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "sea-04",
+      "title": "Full-Moon Moonrise",
+      "photographer": "LeoEspina",
+      "pixabayId": "7855153",
+      "sourceUrl": "https://pixabay.com/photos/sea-moon-sunset-water-dusk-7855153/",
+      "image": "cards/sea/sea-04_7855153.jpg",
+      "thumb": "cards/sea/thumbs/sea-04_7855153.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "sea-05",
+      "title": "Green Sea Turtle Green Turtle",
+      "photographer": "Kanenori",
+      "pixabayId": "8199770",
+      "sourceUrl": "https://pixabay.com/photos/green-sea-turtle-green-turtle-8199770/",
+      "image": "cards/sea/sea-05_8199770.jpg",
+      "thumb": "cards/sea/thumbs/sea-05_8199770.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "sea-06",
+      "title": "Beach Marine",
+      "photographer": "MatthewZheng",
+      "pixabayId": "4967176",
+      "sourceUrl": "https://pixabay.com/photos/beach-marine-water-travel-relax-4967176/",
+      "image": "cards/sea/sea-06_4967176.jpg",
+      "thumb": "cards/sea/thumbs/sea-06_4967176.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "sea-07",
+      "title": "Sunrise Seascape",
+      "photographer": "Sarahhax2210",
+      "pixabayId": "5183917",
+      "sourceUrl": "https://pixabay.com/photos/sunrise-purple-sky-clouds-water-5183917/",
+      "image": "cards/sea/sea-07_5183917.jpg",
+      "thumb": "cards/sea/thumbs/sea-07_5183917.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "sea-08",
+      "title": "Aerial Drone",
+      "photographer": "ollivves",
+      "pixabayId": "3354063",
+      "sourceUrl": "https://pixabay.com/photos/water-travel-ocean-nature-beach-3354063/",
+      "image": "cards/sea/sea-08_3354063.jpg",
+      "thumb": "cards/sea/thumbs/sea-08_3354063.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "sea-09",
+      "title": "Ocean Mountain",
+      "photographer": "Timrael",
+      "pixabayId": "4270250",
+      "sourceUrl": "https://pixabay.com/photos/ocean-mountain-island-cliff-beach-4270250/",
+      "image": "cards/sea/sea-09_4270250.jpg",
+      "thumb": "cards/sea/thumbs/sea-09_4270250.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "sea-10",
+      "title": "Beach Sunset",
+      "photographer": "jiangfei20200519",
+      "pixabayId": "166738",
+      "sourceUrl": "https://pixabay.com/photos/boat-coast-palm-tree-palm-ocean-166738/",
+      "image": "cards/sea/sea-10_166738.jpg",
+      "thumb": "cards/sea/thumbs/sea-10_166738.jpg",
+      "width": 1080,
+      "height": 1920
+    }
+  ]
+}

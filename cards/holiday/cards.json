@@ -1,0 +1,118 @@
+{
+  "id": "holiday",
+  "name": "명절",
+  "emoji": "🏮",
+  "count": 10,
+  "cards": [
+    {
+      "id": "holiday-01",
+      "title": "Korean Asian",
+      "photographer": "StockSnap",
+      "pixabayId": "2587180",
+      "sourceUrl": "https://pixabay.com/photos/korean-asian-hanbok-dress-2587180/",
+      "image": "cards/holiday/holiday-01_2587180.jpg",
+      "thumb": "cards/holiday/thumbs/holiday-01_2587180.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "holiday-02",
+      "title": "Changdeokgung Palace Palace",
+      "photographer": "HeungSoon",
+      "pixabayId": "4545146",
+      "sourceUrl": "https://pixabay.com/photos/changdeokgung-palace-palace-korea-4545146/",
+      "image": "cards/holiday/holiday-02_4545146.jpg",
+      "thumb": "cards/holiday/thumbs/holiday-02_4545146.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "holiday-03",
+      "title": "Woman Hairstyle",
+      "photographer": "ever63",
+      "pixabayId": "7828938",
+      "sourceUrl": "https://pixabay.com/photos/woman-hairstyle-traditional-culture-7828938/",
+      "image": "cards/holiday/holiday-03_7828938.jpg",
+      "thumb": "cards/holiday/thumbs/holiday-03_7828938.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "holiday-04",
+      "title": "Bell Temple",
+      "photographer": "HeungSoon",
+      "pixabayId": "2808889",
+      "sourceUrl": "https://pixabay.com/photos/bell-landscape-section-wind-temple-2808889/",
+      "image": "cards/holiday/holiday-04_2808889.jpg",
+      "thumb": "cards/holiday/thumbs/holiday-04_2808889.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "holiday-05",
+      "title": "Bukchon Hanok",
+      "photographer": "Gray_Rhee",
+      "pixabayId": "4617978",
+      "sourceUrl": "https://pixabay.com/photos/bukchon-hanok-traditional-house-4617978/",
+      "image": "cards/holiday/holiday-05_4617978.jpg",
+      "thumb": "cards/holiday/thumbs/holiday-05_4617978.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "holiday-06",
+      "title": "Korea Flower Background",
+      "photographer": "ajs1980518",
+      "pixabayId": "5001453",
+      "sourceUrl": "https://pixabay.com/photos/korea-traditional-house-traditional-5001453/",
+      "image": "cards/holiday/holiday-06_5001453.jpg",
+      "thumb": "cards/holiday/thumbs/holiday-06_5001453.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "holiday-07",
+      "title": "Sky Landscape",
+      "photographer": "yujeong_Huh",
+      "pixabayId": "6882623",
+      "sourceUrl": "https://pixabay.com/photos/sky-landscape-cloud-traditional-6882623/",
+      "image": "cards/holiday/holiday-07_6882623.jpg",
+      "thumb": "cards/holiday/thumbs/holiday-07_6882623.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "holiday-08",
+      "title": "Hyangwonjeong Pavilion Pavilion",
+      "photographer": "cskkkk",
+      "pixabayId": "7490471",
+      "sourceUrl": "https://pixabay.com/photos/hyangwonjeong-pavilion-pond-7490471/",
+      "image": "cards/holiday/holiday-08_7490471.jpg",
+      "thumb": "cards/holiday/thumbs/holiday-08_7490471.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "holiday-09",
+      "title": "Autumn Palace",
+      "photographer": "cskkkk",
+      "pixabayId": "7588624",
+      "sourceUrl": "https://pixabay.com/photos/autumn-palace-full-width-7588624/",
+      "image": "cards/holiday/holiday-09_7588624.jpg",
+      "thumb": "cards/holiday/thumbs/holiday-09_7588624.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "holiday-10",
+      "title": "Palace Traditional",
+      "photographer": "cskkkk",
+      "pixabayId": "7741330",
+      "sourceUrl": "https://pixabay.com/photos/palace-traditional-gyeongbok-palace-7741330/",
+      "image": "cards/holiday/holiday-10_7741330.jpg",
+      "thumb": "cards/holiday/thumbs/holiday-10_7741330.jpg",
+      "width": 1080,
+      "height": 1920
+    }
+  ]
+}

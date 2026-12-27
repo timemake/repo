@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "base": "https://raw.githubusercontent.com/timemake/repo/main/",
+  "categories": [
+    {
+      "id": "christmas",
+      "name": "크리스마스",
+      "emoji": "🎄",
+      "count": 9,
+      "manifest": "cards/christmas/cards.json"
+    },
+    {
+      "id": "newyear",
+      "name": "새해",
+      "emoji": "🎆",
+      "count": 10,
+      "manifest": "cards/newyear/cards.json"
+    },
+    {
+      "id": "holiday",
+      "name": "명절",
+      "emoji": "🏮",
+      "count": 10,
+      "manifest": "cards/holiday/cards.json"
+    },
+    {
+      "id": "night",
+      "name": "밤",
+      "emoji": "🌙",
+      "count": 10,
+      "manifest": "cards/night/cards.json"
+    },
+    {
+      "id": "morning",
+      "name": "아침",
+      "emoji": "🌅",
+      "count": 10,
+      "manifest": "cards/morning/cards.json"
+    },
+    {
+      "id": "thanks",
+      "name": "감사",
+      "emoji": "💐",
+      "count": 9,
+      "manifest": "cards/thanks/cards.json"
+    },
+    {
+      "id": "cheer",
+      "name": "응원",
+      "emoji": "🌻",
+      "count": 10,
+      "manifest": "cards/cheer/cards.json"
+    },
+    {
+      "id": "birthday",
+      "name": "생일",
+      "emoji": "🎂",
+      "count": 10,
+      "manifest": "cards/birthday/cards.json"
+    },
+    {
+      "id": "love",
+      "name": "사랑",
+      "emoji": "❤️",
+      "count": 10,
+      "manifest": "cards/love/cards.json"
+    },
+    {
+      "id": "spring",
+      "name": "봄",
+      "emoji": "🌸",
+      "count": 10,
+      "manifest": "cards/spring/cards.json"
+    },
+    {
+      "id": "summer",
+      "name": "여름",
+      "emoji": "🌊",
+      "count": 11,
+      "manifest": "cards/summer/cards.json"
+    },
+    {
+      "id": "autumn",
+      "name": "가을",
+      "emoji": "🍁",
+      "count": 11,
+      "manifest": "cards/autumn/cards.json"
+    },
+    {
+      "id": "winter",
+      "name": "겨울",
+      "emoji": "❄️",
+      "count": 11,
+      "manifest": "cards/winter/cards.json"
+    },
+    {
+      "id": "sea",
+      "name": "바다",
+      "emoji": "🌊",
+      "count": 10,
+      "manifest": "cards/sea/cards.json"
+    }
+  ]
+}

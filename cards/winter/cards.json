@@ -1,0 +1,129 @@
+{
+  "id": "winter",
+  "name": "겨울",
+  "emoji": "❄️",
+  "count": 11,
+  "cards": [
+    {
+      "id": "winter-01",
+      "title": "Winter Snow",
+      "photographer": "cocoparisienne",
+      "pixabayId": "343565",
+      "sourceUrl": "https://pixabay.com/photos/winter-white-cold-snow-wintry-343565/",
+      "image": "cards/winter/winter-01_343565.jpg",
+      "thumb": "cards/winter/thumbs/winter-01_343565.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "winter-02",
+      "title": "Snow Winter",
+      "photographer": "moniquayle",
+      "pixabayId": "1768544",
+      "sourceUrl": "https://pixabay.com/photos/snow-winter-firs-wintry-1768544/",
+      "image": "cards/winter/winter-02_1768544.jpg",
+      "thumb": "cards/winter/thumbs/winter-02_1768544.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "winter-03",
+      "title": "Deer Doe",
+      "photographer": "Alef_photograph",
+      "pixabayId": "1842508",
+      "sourceUrl": "https://pixabay.com/photos/winter-snow-deer-animal-wildlife-1842508/",
+      "image": "cards/winter/winter-03_1842508.jpg",
+      "thumb": "cards/winter/thumbs/winter-03_1842508.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "winter-04",
+      "title": "Lake-Louise Banff",
+      "photographer": "Olichel",
+      "pixabayId": "2896379",
+      "sourceUrl": "https://pixabay.com/photos/lake-louise-canada-banff-landscape-2896379/",
+      "image": "cards/winter/winter-04_2896379.jpg",
+      "thumb": "cards/winter/thumbs/winter-04_2896379.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "winter-05",
+      "title": "Winter Snow",
+      "photographer": "susnpics",
+      "pixabayId": "5942468",
+      "sourceUrl": "https://pixabay.com/photos/hills-winter-sunset-snow-trees-5942468/",
+      "image": "cards/winter/winter-05_5942468.jpg",
+      "thumb": "cards/winter/thumbs/winter-05_5942468.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "winter-06",
+      "title": "Winter Snow",
+      "photographer": "Pezibear",
+      "pixabayId": "6890764",
+      "sourceUrl": "https://pixabay.com/photos/winter-christmas-snow-nature-hut-6890764/",
+      "image": "cards/winter/winter-06_6890764.jpg",
+      "thumb": "cards/winter/thumbs/winter-06_6890764.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "winter-07",
+      "title": "Winter Forest Snow",
+      "photographer": "Leonhard_Niederwimmer",
+      "pixabayId": "7677111",
+      "sourceUrl": "https://pixabay.com/photos/winter-forest-snow-winter-frost-7677111/",
+      "image": "cards/winter/winter-07_7677111.jpg",
+      "thumb": "cards/winter/thumbs/winter-07_7677111.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "winter-08",
+      "title": "Cabin Snow",
+      "photographer": "ahmetyuksek",
+      "pixabayId": "9477457",
+      "sourceUrl": "https://pixabay.com/photos/snowy-cabin-winter-retreat-9477457/",
+      "image": "cards/winter/winter-08_9477457.jpg",
+      "thumb": "cards/winter/thumbs/winter-08_9477457.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "winter-09",
+      "title": "Snow Winter",
+      "photographer": "pen_ash",
+      "pixabayId": "10134653",
+      "sourceUrl": "https://pixabay.com/photos/snow-winter-nature-landscape-cold-10134653/",
+      "image": "cards/winter/winter-09_10134653.jpg",
+      "thumb": "cards/winter/thumbs/winter-09_10134653.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "winter-10",
+      "title": "Snow Alpine Lake",
+      "photographer": "ahmetyuksek",
+      "pixabayId": "10359150",
+      "sourceUrl": "https://pixabay.com/photos/snow-covered-lake-mountain-reflection-10359150/",
+      "image": "cards/winter/winter-10_10359150.jpg",
+      "thumb": "cards/winter/thumbs/winter-10_10359150.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "winter-11",
+      "title": "Forest Trees",
+      "photographer": "alccactoos",
+      "pixabayId": "9322222",
+      "sourceUrl": "https://pixabay.com/photos/forest-trees-winter-trail-nature-9322222/",
+      "image": "cards/winter/winter-11_9322222.jpg",
+      "thumb": "cards/winter/thumbs/winter-11_9322222.jpg",
+      "width": 1080,
+      "height": 1920
+    }
+  ]
+}

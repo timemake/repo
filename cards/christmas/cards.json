@@ -1,0 +1,107 @@
+{
+  "id": "christmas",
+  "name": "크리스마스",
+  "emoji": "🎄",
+  "count": 9,
+  "cards": [
+    {
+      "id": "christmas-01",
+      "title": "Christmas Christmas-Tree",
+      "photographer": "Felix-Mittermeier",
+      "pixabayId": "3023415",
+      "sourceUrl": "https://pixabay.com/photos/christmas-tree-ornament-deco-3023415/",
+      "image": "cards/christmas/christmas-01_3023415.jpg",
+      "thumb": "cards/christmas/thumbs/christmas-01_3023415.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "christmas-02",
+      "title": "Pinecone Spruce",
+      "photographer": "fietzfotos",
+      "pixabayId": "3890817",
+      "sourceUrl": "https://pixabay.com/photos/pinecone-christmas-time-green-3890817/",
+      "image": "cards/christmas/christmas-02_3890817.jpg",
+      "thumb": "cards/christmas/thumbs/christmas-02_3890817.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "christmas-03",
+      "title": "Christmas Xmas",
+      "photographer": "meelina",
+      "pixabayId": "3974099",
+      "sourceUrl": "https://pixabay.com/photos/new-year-christmas-xmas-new-3974099/",
+      "image": "cards/christmas/christmas-03_3974099.jpg",
+      "thumb": "cards/christmas/thumbs/christmas-03_3974099.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "christmas-04",
+      "title": "Christmas Wreath Evergreen",
+      "photographer": "RenetteHaramis",
+      "pixabayId": "7880148",
+      "sourceUrl": "https://pixabay.com/photos/wreath-christmas-wreath-decorations-7880148/",
+      "image": "cards/christmas/christmas-04_7880148.jpg",
+      "thumb": "cards/christmas/thumbs/christmas-04_7880148.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "christmas-05",
+      "title": "Christmas Christmas-Tree",
+      "photographer": "KatrinDitrih",
+      "pixabayId": "4139679",
+      "sourceUrl": "https://pixabay.com/photos/christmas-gifts-tradition-cozy-4139679/",
+      "image": "cards/christmas/christmas-05_4139679.jpg",
+      "thumb": "cards/christmas/thumbs/christmas-05_4139679.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "christmas-06",
+      "title": "Christmas Christmas-Tree",
+      "photographer": "Vladvictoria",
+      "pixabayId": "6838719",
+      "sourceUrl": "https://pixabay.com/photos/branch-ornaments-lights-tree-6838719/",
+      "image": "cards/christmas/christmas-06_6838719.jpg",
+      "thumb": "cards/christmas/thumbs/christmas-06_6838719.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "christmas-07",
+      "title": "Christmas Ornament",
+      "photographer": "neelam279",
+      "pixabayId": "8413268",
+      "sourceUrl": "https://pixabay.com/photos/christmas-ball-red-ball-8413268/",
+      "image": "cards/christmas/christmas-07_8413268.jpg",
+      "thumb": "cards/christmas/thumbs/christmas-07_8413268.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "christmas-08",
+      "title": "Christmas Ornament",
+      "photographer": "guvo59",
+      "pixabayId": "8449616",
+      "sourceUrl": "https://pixabay.com/photos/christmas-balls-fairy-lights-deco-8449616/",
+      "image": "cards/christmas/christmas-08_8449616.jpg",
+      "thumb": "cards/christmas/thumbs/christmas-08_8449616.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "christmas-09",
+      "title": "Pinecone Ornament",
+      "photographer": "neelam279",
+      "pixabayId": "10001896",
+      "sourceUrl": "https://pixabay.com/photos/pinecone-christmas-decoration-jaw-10001896/",
+      "image": "cards/christmas/christmas-09_10001896.jpg",
+      "thumb": "cards/christmas/thumbs/christmas-09_10001896.jpg",
+      "width": 1080,
+      "height": 1920
+    }
+  ]
+}

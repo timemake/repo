@@ -1,0 +1,118 @@
+{
+  "id": "cheer",
+  "name": "응원",
+  "emoji": "🌻",
+  "count": 10,
+  "cards": [
+    {
+      "id": "cheer-01",
+      "title": "Cake Dessert",
+      "photographer": "imazite",
+      "pixabayId": "3669245",
+      "sourceUrl": "https://pixabay.com/photos/cake-food-dessert-delicious-baking-3669245/",
+      "image": "cards/cheer/cheer-01_3669245.jpg",
+      "thumb": "cards/cheer/thumbs/cheer-01_3669245.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "cheer-02",
+      "title": "Coupe Glass",
+      "photographer": "_badun",
+      "pixabayId": "8320734",
+      "sourceUrl": "https://pixabay.com/photos/glass-drink-stemware-crystalware-8320734/",
+      "image": "cards/cheer/cheer-02_8320734.jpg",
+      "thumb": "cards/cheer/thumbs/cheer-02_8320734.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "cheer-03",
+      "title": "Glitter Confetti",
+      "photographer": "WunderlichtFotografie",
+      "pixabayId": "9297612",
+      "sourceUrl": "https://pixabay.com/photos/glitter-confetti-party-christmas-9297612/",
+      "image": "cards/cheer/cheer-03_9297612.jpg",
+      "thumb": "cards/cheer/thumbs/cheer-03_9297612.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "cheer-04",
+      "title": "Berliner Krapfen",
+      "photographer": "randomhh",
+      "pixabayId": "4773056",
+      "sourceUrl": "https://pixabay.com/photos/carnival-donut-streamer-confetti-4773056/",
+      "image": "cards/cheer/cheer-04_4773056.jpg",
+      "thumb": "cards/cheer/thumbs/cheer-04_4773056.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "cheer-05",
+      "title": "Dachshund Crown",
+      "photographer": "RebaSpike",
+      "pixabayId": "8043110",
+      "sourceUrl": "https://pixabay.com/photos/dachshund-crown-hat-balloons-party-8043110/",
+      "image": "cards/cheer/cheer-05_8043110.jpg",
+      "thumb": "cards/cheer/thumbs/cheer-05_8043110.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "cheer-06",
+      "title": "Sunflower Flower",
+      "photographer": "Dioptrius",
+      "pixabayId": "1621990",
+      "sourceUrl": "https://pixabay.com/photos/sunflower-flower-blossom-bloom-1621990/",
+      "image": "cards/cheer/cheer-06_1621990.jpg",
+      "thumb": "cards/cheer/thumbs/cheer-06_1621990.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "cheer-07",
+      "title": "Sunflower Flower",
+      "photographer": "Anrita1705",
+      "pixabayId": "8175248",
+      "sourceUrl": "https://pixabay.com/photos/sunflowers-flowers-blossoms-floral-8175248/",
+      "image": "cards/cheer/cheer-07_8175248.jpg",
+      "thumb": "cards/cheer/thumbs/cheer-07_8175248.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "cheer-08",
+      "title": "Hot-Air-Balloon Balloon",
+      "photographer": "suju-foto",
+      "pixabayId": "2021525",
+      "sourceUrl": "https://pixabay.com/photos/balloon-balloon-envelope-2021525/",
+      "image": "cards/cheer/cheer-08_2021525.jpg",
+      "thumb": "cards/cheer/thumbs/cheer-08_2021525.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "cheer-09",
+      "title": "Hot Air Balloon Africa",
+      "photographer": "KevinSchmid",
+      "pixabayId": "4993835",
+      "sourceUrl": "https://pixabay.com/photos/hot-air-balloon-africa-desert-4993835/",
+      "image": "cards/cheer/cheer-09_4993835.jpg",
+      "thumb": "cards/cheer/thumbs/cheer-09_4993835.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "cheer-10",
+      "title": "Hot-Air-Balloon Balloon",
+      "photographer": "MoriartysDV",
+      "pixabayId": "10402738",
+      "sourceUrl": "https://pixabay.com/photos/hot-air-balloon-balloon-colorful-10402738/",
+      "image": "cards/cheer/cheer-10_10402738.jpg",
+      "thumb": "cards/cheer/thumbs/cheer-10_10402738.jpg",
+      "width": 1080,
+      "height": 1920
+    }
+  ]
+}

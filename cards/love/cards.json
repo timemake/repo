@@ -1,0 +1,118 @@
+{
+  "id": "love",
+  "name": "사랑",
+  "emoji": "❤️",
+  "count": 10,
+  "cards": [
+    {
+      "id": "love-01",
+      "title": "Padlock Love-Lock",
+      "photographer": "pixelcreatures",
+      "pixabayId": "268151",
+      "sourceUrl": "https://pixabay.com/photos/heart-lock-padlock-fence-locked-268151/",
+      "image": "cards/love/love-01_268151.jpg",
+      "thumb": "cards/love/thumbs/love-01_268151.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "love-02",
+      "title": "Heart Cloud",
+      "photographer": "oo11o",
+      "pixabayId": "1213475",
+      "sourceUrl": "https://pixabay.com/photos/heart-clouds-sky-blue-sky-love-1213475/",
+      "image": "cards/love/love-02_1213475.jpg",
+      "thumb": "cards/love/thumbs/love-02_1213475.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "love-03",
+      "title": "Heart Sunset",
+      "photographer": "Monsterkoi",
+      "pixabayId": "2824974",
+      "sourceUrl": "https://pixabay.com/photos/background-texture-sun-vitamin-d3-2824974/",
+      "image": "cards/love/love-03_2824974.jpg",
+      "thumb": "cards/love/thumbs/love-03_2824974.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "love-04",
+      "title": "Heart Cloud",
+      "photographer": "AStoKo",
+      "pixabayId": "4528490",
+      "sourceUrl": "https://pixabay.com/photos/heart-cloud-heaven-horizon-4528490/",
+      "image": "cards/love/love-04_4528490.jpg",
+      "thumb": "cards/love/thumbs/love-04_4528490.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "love-05",
+      "title": "Heart Cookie Sugar Cookie",
+      "photographer": "blandinejoannic",
+      "pixabayId": "9553855",
+      "sourceUrl": "https://pixabay.com/photos/biscuit-cookie-heart-love-symbol-9553855/",
+      "image": "cards/love/love-05_9553855.jpg",
+      "thumb": "cards/love/thumbs/love-05_9553855.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "love-06",
+      "title": "Rose Red-Rose",
+      "photographer": "Bergadder",
+      "pixabayId": "266785",
+      "sourceUrl": "https://pixabay.com/photos/rose-red-rose-red-flower-266785/",
+      "image": "cards/love/love-06_266785.jpg",
+      "thumb": "cards/love/thumbs/love-06_266785.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "love-07",
+      "title": "Rose Red-Rose",
+      "photographer": "PublicDomainPictures",
+      "pixabayId": "316715",
+      "sourceUrl": "https://pixabay.com/photos/rose-plant-flower-nature-woman-316715/",
+      "image": "cards/love/love-07_316715.jpg",
+      "thumb": "cards/love/thumbs/love-07_316715.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "love-08",
+      "title": "Rose Red",
+      "photographer": "No-longer-here",
+      "pixabayId": "2811552",
+      "sourceUrl": "https://pixabay.com/photos/rose-red-flower-red-rose-love-2811552/",
+      "image": "cards/love/love-08_2811552.jpg",
+      "thumb": "cards/love/thumbs/love-08_2811552.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "love-09",
+      "title": "Rose Red-Rose",
+      "photographer": "abikphotography",
+      "pixabayId": "7109258",
+      "sourceUrl": "https://pixabay.com/photos/flower-rose-bloom-blossom-botany-7109258/",
+      "image": "cards/love/love-09_7109258.jpg",
+      "thumb": "cards/love/thumbs/love-09_7109258.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "love-10",
+      "title": "Red Roses Red Flowers",
+      "photographer": "susan-lu4esm",
+      "pixabayId": "7673537",
+      "sourceUrl": "https://pixabay.com/photos/red-roses-red-flowers-yard-roses-7673537/",
+      "image": "cards/love/love-10_7673537.jpg",
+      "thumb": "cards/love/thumbs/love-10_7673537.jpg",
+      "width": 1080,
+      "height": 1920
+    }
+  ]
+}

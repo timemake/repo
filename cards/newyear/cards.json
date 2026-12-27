@@ -1,0 +1,118 @@
+{
+  "id": "newyear",
+  "name": "새해",
+  "emoji": "🎆",
+  "count": 10,
+  "cards": [
+    {
+      "id": "newyear-01",
+      "title": "Sylvester Sparkling Wine",
+      "photographer": "jassy_holzi",
+      "pixabayId": "4401086",
+      "sourceUrl": "https://pixabay.com/photos/sylvester-sparkling-wine-champagne-4401086/",
+      "image": "cards/newyear/newyear-01_4401086.jpg",
+      "thumb": "cards/newyear/thumbs/newyear-01_4401086.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "newyear-02",
+      "title": "Mulled-Wine Cocktail",
+      "photographer": "a_blsv",
+      "pixabayId": "6876097",
+      "sourceUrl": "https://pixabay.com/photos/christmas-drink-mulled-wine-6876097/",
+      "image": "cards/newyear/newyear-02_6876097.jpg",
+      "thumb": "cards/newyear/thumbs/newyear-02_6876097.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "newyear-03",
+      "title": "Champagne Sparkling-Wine",
+      "photographer": "Annika1707",
+      "pixabayId": "6915819",
+      "sourceUrl": "https://pixabay.com/photos/champagne-sparklers-new-year-6915819/",
+      "image": "cards/newyear/newyear-03_6915819.jpg",
+      "thumb": "cards/newyear/thumbs/newyear-03_6915819.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "newyear-04",
+      "title": "Color Firework",
+      "photographer": "VietFotos",
+      "pixabayId": "7957849",
+      "sourceUrl": "https://pixabay.com/photos/color-firework-night-city-colorful-7957849/",
+      "image": "cards/newyear/newyear-04_7957849.jpg",
+      "thumb": "cards/newyear/thumbs/newyear-04_7957849.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "newyear-05",
+      "title": "Firework Fireworks",
+      "photographer": "ftanuki",
+      "pixabayId": "891660",
+      "sourceUrl": "https://pixabay.com/photos/fireworks-summer-in-japan-night-891660/",
+      "image": "cards/newyear/newyear-05_891660.jpg",
+      "thumb": "cards/newyear/thumbs/newyear-05_891660.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "newyear-06",
+      "title": "Firework Silvester",
+      "photographer": "Pexels",
+      "pixabayId": "1285261",
+      "sourceUrl": "https://pixabay.com/photos/firework-silvester-night-event-1285261/",
+      "image": "cards/newyear/newyear-06_1285261.jpg",
+      "thumb": "cards/newyear/thumbs/newyear-06_1285261.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "newyear-07",
+      "title": "Firework Fireworks",
+      "photographer": "Suzzamar",
+      "pixabayId": "1972850",
+      "sourceUrl": "https://pixabay.com/photos/new-year-new-year-2017-fireworks-1972850/",
+      "image": "cards/newyear/newyear-07_1972850.jpg",
+      "thumb": "cards/newyear/thumbs/newyear-07_1972850.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "newyear-08",
+      "title": "Fireworks Nature",
+      "photographer": "Kanenori",
+      "pixabayId": "8182800",
+      "sourceUrl": "https://pixabay.com/photos/fireworks-fireworks-display-lake-8182800/",
+      "image": "cards/newyear/newyear-08_8182800.jpg",
+      "thumb": "cards/newyear/thumbs/newyear-08_8182800.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "newyear-09",
+      "title": "Sparkler Heart",
+      "photographer": "lila_getupft",
+      "pixabayId": "9303542",
+      "sourceUrl": "https://pixabay.com/photos/fireworks-heart-new-years-day-9303542/",
+      "image": "cards/newyear/newyear-09_9303542.jpg",
+      "thumb": "cards/newyear/thumbs/newyear-09_9303542.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "newyear-10",
+      "title": "Firework Pyrotechnic",
+      "photographer": "jsachs99",
+      "pixabayId": "10484019",
+      "sourceUrl": "https://pixabay.com/photos/fireworks-night-sea-celebration-10484019/",
+      "image": "cards/newyear/newyear-10_10484019.jpg",
+      "thumb": "cards/newyear/thumbs/newyear-10_10484019.jpg",
+      "width": 1080,
+      "height": 1920
+    }
+  ]
+}

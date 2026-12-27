@@ -1,0 +1,129 @@
+{
+  "id": "autumn",
+  "name": "가을",
+  "emoji": "🍁",
+  "count": 11,
+  "cards": [
+    {
+      "id": "autumn-01",
+      "title": "Autumn Fall",
+      "photographer": "geralt",
+      "pixabayId": "111315",
+      "sourceUrl": "https://pixabay.com/photos/autumn-leaves-foliage-fall-111315/",
+      "image": "cards/autumn/autumn-01_111315.jpg",
+      "thumb": "cards/autumn/thumbs/autumn-01_111315.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "autumn-02",
+      "title": "Autumn Fall",
+      "photographer": "IdeaMajesty",
+      "pixabayId": "5555938",
+      "sourceUrl": "https://pixabay.com/photos/trees-forest-woods-trail-path-5555938/",
+      "image": "cards/autumn/autumn-02_5555938.jpg",
+      "thumb": "cards/autumn/thumbs/autumn-02_5555938.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "autumn-03",
+      "title": "Path Forest",
+      "photographer": "Leonhard_Niederwimmer",
+      "pixabayId": "8357154",
+      "sourceUrl": "https://pixabay.com/photos/path-fall-hike-leaves-forest-8357154/",
+      "image": "cards/autumn/autumn-03_8357154.jpg",
+      "thumb": "cards/autumn/thumbs/autumn-03_8357154.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "autumn-04",
+      "title": "Autumn Maple",
+      "photographer": "KRiemer",
+      "pixabayId": "8386067",
+      "sourceUrl": "https://pixabay.com/photos/fall-nature-maple-maple-leaves-8386067/",
+      "image": "cards/autumn/autumn-04_8386067.jpg",
+      "thumb": "cards/autumn/thumbs/autumn-04_8386067.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "autumn-05",
+      "title": "Fall Trees",
+      "photographer": "fietzfotos",
+      "pixabayId": "8404115",
+      "sourceUrl": "https://pixabay.com/photos/fall-trees-hill-slope-forest-8404115/",
+      "image": "cards/autumn/autumn-05_8404115.jpg",
+      "thumb": "cards/autumn/thumbs/autumn-05_8404115.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "autumn-06",
+      "title": "Maple Leaf Leaf",
+      "photographer": "brunoabdiel",
+      "pixabayId": "10098317",
+      "sourceUrl": "https://pixabay.com/photos/leaf-nature-leaves-plant-fall-10098317/",
+      "image": "cards/autumn/autumn-06_10098317.jpg",
+      "thumb": "cards/autumn/thumbs/autumn-06_10098317.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "autumn-07",
+      "title": "Leaf Maple",
+      "photographer": "Monikas_Wunderwelt",
+      "pixabayId": "10544685",
+      "sourceUrl": "https://pixabay.com/photos/leaf-heart-autumn-nature-10544685/",
+      "image": "cards/autumn/autumn-07_10544685.jpg",
+      "thumb": "cards/autumn/thumbs/autumn-07_10544685.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "autumn-08",
+      "title": "Forest Tree",
+      "photographer": "EvgeniT",
+      "pixabayId": "4591082",
+      "sourceUrl": "https://pixabay.com/photos/lake-forest-trees-woods-water-4591082/",
+      "image": "cards/autumn/autumn-08_4591082.jpg",
+      "thumb": "cards/autumn/thumbs/autumn-08_4591082.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "autumn-09",
+      "title": "Curved-Road Forest-Road",
+      "photographer": "ahmetyuksek",
+      "pixabayId": "10072702",
+      "sourceUrl": "https://pixabay.com/photos/curved-road-autumn-forest-10072702/",
+      "image": "cards/autumn/autumn-09_10072702.jpg",
+      "thumb": "cards/autumn/thumbs/autumn-09_10072702.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "autumn-10",
+      "title": "Forest Woodland",
+      "photographer": "Wolfgang_Hasselmann",
+      "pixabayId": "10458298",
+      "sourceUrl": "https://pixabay.com/photos/forest-darkness-autumn-pathway-sun-10458298/",
+      "image": "cards/autumn/autumn-10_10458298.jpg",
+      "thumb": "cards/autumn/thumbs/autumn-10_10458298.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "autumn-11",
+      "title": "Autumn Fog",
+      "photographer": "AnNeef",
+      "pixabayId": "10596568",
+      "sourceUrl": "https://pixabay.com/photos/autumn-fog-forest-lake-reflection-10596568/",
+      "image": "cards/autumn/autumn-11_10596568.jpg",
+      "thumb": "cards/autumn/thumbs/autumn-11_10596568.jpg",
+      "width": 1080,
+      "height": 1920
+    }
+  ]
+}

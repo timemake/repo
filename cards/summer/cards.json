@@ -1,0 +1,129 @@
+{
+  "id": "summer",
+  "name": "여름",
+  "emoji": "🌊",
+  "count": 11,
+  "cards": [
+    {
+      "id": "summer-01",
+      "title": "Couple Silhouette",
+      "photographer": "Jackdrafahl",
+      "pixabayId": "5357132",
+      "sourceUrl": "https://pixabay.com/photos/couple-silhouette-beach-freedom-5357132/",
+      "image": "cards/summer/summer-01_5357132.jpg",
+      "thumb": "cards/summer/thumbs/summer-01_5357132.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "summer-02",
+      "title": "Sea Grass",
+      "photographer": "Ylanite",
+      "pixabayId": "5515005",
+      "sourceUrl": "https://pixabay.com/photos/sea-grass-beach-nature-landscape-5515005/",
+      "image": "cards/summer/summer-02_5515005.jpg",
+      "thumb": "cards/summer/thumbs/summer-02_5515005.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "summer-03",
+      "title": "Sunset Palm",
+      "photographer": "TheOtherKev",
+      "pixabayId": "7607500",
+      "sourceUrl": "https://pixabay.com/photos/sunset-palm-tree-ocean-coast-7607500/",
+      "image": "cards/summer/summer-03_7607500.jpg",
+      "thumb": "cards/summer/thumbs/summer-03_7607500.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "summer-04",
+      "title": "Beach Sea",
+      "photographer": "ELG21",
+      "pixabayId": "7886067",
+      "sourceUrl": "https://pixabay.com/photos/beach-sea-sand-darling-clouds-7886067/",
+      "image": "cards/summer/summer-04_7886067.jpg",
+      "thumb": "cards/summer/thumbs/summer-04_7886067.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "summer-05",
+      "title": "Umbrella Beach",
+      "photographer": "photostockeditor",
+      "pixabayId": "9710962",
+      "sourceUrl": "https://pixabay.com/photos/umbrella-beach-summer-sand-teal-9710962/",
+      "image": "cards/summer/summer-05_9710962.jpg",
+      "thumb": "cards/summer/thumbs/summer-05_9710962.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "summer-06",
+      "title": "Forest Woodland",
+      "photographer": "ArtTower",
+      "pixabayId": "56930",
+      "sourceUrl": "https://pixabay.com/photos/forest-trees-sunlight-woods-56930/",
+      "image": "cards/summer/summer-06_56930.jpg",
+      "thumb": "cards/summer/thumbs/summer-06_56930.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "summer-07",
+      "title": "Tree Path",
+      "photographer": "silviarita",
+      "pixabayId": "2897757",
+      "sourceUrl": "https://pixabay.com/photos/trees-path-trail-forest-nature-2897757/",
+      "image": "cards/summer/summer-07_2897757.jpg",
+      "thumb": "cards/summer/thumbs/summer-07_2897757.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "summer-08",
+      "title": "Chamomile Daisy",
+      "photographer": "Couleur",
+      "pixabayId": "10353965",
+      "sourceUrl": "https://pixabay.com/photos/chamomile-flowers-nature-garden-10353965/",
+      "image": "cards/summer/summer-08_10353965.jpg",
+      "thumb": "cards/summer/thumbs/summer-08_10353965.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "summer-09",
+      "title": "Wheat Ear",
+      "photographer": "Alexas_Fotos",
+      "pixabayId": "10361720",
+      "sourceUrl": "https://pixabay.com/photos/wheat-grain-field-harvest-summery-10361720/",
+      "image": "cards/summer/summer-09_10361720.jpg",
+      "thumb": "cards/summer/thumbs/summer-09_10361720.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "summer-10",
+      "title": "Butterfly Fritillary",
+      "photographer": "jwvein",
+      "pixabayId": "10370024",
+      "sourceUrl": "https://pixabay.com/photos/butterfly-flower-nature-macro-10370024/",
+      "image": "cards/summer/summer-10_10370024.jpg",
+      "thumb": "cards/summer/thumbs/summer-10_10370024.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "summer-11",
+      "title": "Daisy Oxeye-Daisy",
+      "photographer": "Jan_Meyes",
+      "pixabayId": "10428572",
+      "sourceUrl": "https://pixabay.com/photos/flowers-daisy-nature-green-summer-10428572/",
+      "image": "cards/summer/summer-11_10428572.jpg",
+      "thumb": "cards/summer/thumbs/summer-11_10428572.jpg",
+      "width": 1080,
+      "height": 1920
+    }
+  ]
+}
